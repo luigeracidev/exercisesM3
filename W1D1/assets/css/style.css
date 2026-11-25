@@ -1,0 +1,123 @@
+/*
+ESERCIZIO 1) Crea un selettore per selezionare l'<h1> nella sezione "hero", ovvero nel jumbotron
+ESERCIZIO 2) Crea un selettore per selezionare tutti i figli dell'elemento navbar
+ESERCIZIO 3) Crea un selettore per selezionare il link "Continua a leggere" del jumbotron
+ESERCIZIO 4) Crea un selettore per selezionare il primo blog post
+ESERCIZIO 5) Crea un selettore per selezionare l'<hr> del primo blog post e colorarlo di rosso
+ESERCIZIO 6) Crea un selettore per selezionare i link pari della navbar
+ESERCIZIO 7) Crea un selettore per selezionare tutti gli <li> della prima "ordered-list" della sidebar ("Archivio")
+ESERCIZIO 8) Crea un selettore per selezionare l'autore del secondo blog post
+ESERCIZIO 9) Crea un selettore per selezionare il secondo <li> della lista del terzo blog post
+ESERCIZIO 10) Crea un selettore per selezionare il link "Torna su" che trovi a fondo pagina nell'angolo in basso a destra
+ESERCIZIO 11) Crea un selettore per selezionare il bottone "Nuovi" che trovi in basso
+ESERCIZIO 12) Crea un selettore per selezionare il secondo link del footer
+*/
+
+/*
+ESERCIZIO 1) Crea un selettore per selezionare l'<h1> 
+nella sezione "hero", ovvero nel jumbotron
+*/
+
+div.jumbotron h1 {
+    color: red;
+}
+
+/*
+ESERCIZIO 2) Crea un selettore per selezionare tutti i 
+figli dell'elemento navbar
+*/
+
+nav.nav>* {
+    border-bottom: 2px solid black;
+}
+
+/*
+ESERCIZIO 3) Crea un selettore per selezionare il link 
+"Continua a leggere" del jumbotron
+*/
+
+div.jumbotron>div>p>a:last-child {
+    color: blueviolet;
+}
+
+/*
+ESERCIZIO 4) Crea un selettore per selezionare il primo blog post
+*/
+
+div.blog-post:nth-of-type(1) {
+    background-color: bisque;
+}
+
+/*
+ESERCIZIO 5) Crea un selettore per selezionare l'<hr> del 
+primo blog post e colorarlo di rosso
+*/
+
+div.blog-post:nth-of-type(1) hr {
+    background-color: red;
+}
+
+/*
+ESERCIZIO 6) Crea un selettore per selezionare i 
+link pari della navbar
+*/
+
+nav.nav>*:nth-child(even) {
+    border: 2px solid peru;
+}
+
+/*
+ESERCIZIO 7) Crea un selettore per selezionare tutti gli <li> 
+della prima "ordered-list" della sidebar ("Archivio")
+*/
+
+aside>div:nth-child(2)>ol>li {
+    background-color: aquamarine;
+    margin-bottom: 2px;
+}
+
+/*
+ESERCIZIO 8) Crea un selettore per selezionare l'autore del 
+secondo blog post
+*/
+div.blog-main>div:nth-of-type(2)>p.blog-post-meta>a {
+    background-color: antiquewhite;
+}
+
+/*
+ESERCIZIO 9) Crea un selettore per selezionare il secondo 
+<li> della lista del terzo blog post
+*/
+
+div.blog-main>div:nth-of-type(3)>ul>li:nth-child(2) {
+    background-color: coral;
+}
+
+/*
+ESERCIZIO 10) Crea un selettore per selezionare il link 
+"Torna su" che trovi a fondo pagina nell'angolo in basso a destra
+*/
+
+body>a:last-of-type {
+    background-color: cadetblue;
+}
+
+/*
+ESERCIZIO 11) Crea un selettore per selezionare il 
+bottone "Nuovi" che trovi in basso
+*/
+
+div.blog-main>nav>a:last-child {
+    color: red;
+    border-color: red;
+}
+
+/*
+ESERCIZIO 12) Crea un selettore per 
+selezionare il secondo link del footer
+*/
+
+footer.blog-footer>p>a:nth-child(2) {
+    color: brown;
+    font-weight: bold;
+}
