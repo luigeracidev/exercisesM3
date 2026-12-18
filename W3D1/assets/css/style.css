@@ -1,0 +1,265 @@
+:root {
+    --brand: #7550fe
+}
+
+
+body {
+    background-color: #f5f4f8;
+}
+
+#notify {
+    width: 50px;
+    height: 50px;
+    position: relative;
+}
+
+.notify-status {
+    width: 15px;
+    height: 15px;
+    background-color: #7550fe;
+    border: 3px solid white;
+    display: inline-block;
+    position: absolute;
+    border-radius: 50%;
+    top: 0;
+    right: 0;
+}
+
+div#avatar button {
+    border: none;
+    background-color: white;
+}
+
+button.dropdown-toggle::after {
+    display: none;
+}
+
+.menu-avatar {
+    width: 300px;
+    background-color: white;
+}
+
+
+#avatar {
+    width: 50px;
+    height: 50px;
+    position: relative;
+
+}
+
+.avatar img {
+    width: 40px;
+}
+
+.online-status {
+    width: 15px;
+    height: 15px;
+    background-color: #14ca96;
+    border: 3px solid white;
+    display: inline-block;
+    position: absolute;
+    border-radius: 50%;
+    bottom: 0;
+    right: 0;
+}
+
+#hero {
+    background-color: var(--brand)
+}
+
+/*
+.btn-success .btn-light {
+    background-color: #1acb98;
+    border: none;
+}
+*/
+.icon-1 {
+    background-color: #ffeeda;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.poster img {
+    display: block;
+    max-width: 100%;
+}
+
+#recommended-section {
+    position: relative;
+}
+
+.btn-right {
+    position: absolute;
+    top: 54%;
+    right: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+
+.btn-left {
+    position: absolute;
+    top: 54%;
+    left: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+/*
+
+#recommended-section button.btn-right {
+    position: absolute;
+    top: 54%;
+    right: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+
+#recommended-section button.btn-left {
+    position: absolute;
+    top: 54%;
+    left: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+
+
+#most-popular button.btn-right {
+    position: absolute;
+    top: 54%;
+    right: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+
+#most-popular button.btn-left {
+    position: absolute;
+    top: 54%;
+    left: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+#trending button.btn-right {
+    position: absolute;
+    top: 54%;
+    right: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+
+#trending button.btn-left {
+    position: absolute;
+    top: 54%;
+    left: 0;
+    border: none;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid gray;
+}
+
+*/
+
+#most-popular {
+    position: relative;
+}
+
+#trending {
+    position: relative;
+}
+
+.violet {
+    color: var(--brand)
+}
+
+.bi-bookmark .centro {
+    fill: transparent;
+    transition: 0.3s;
+}
+
+.bi-bookmark:hover .centro {
+    fill: #212529;
+
+}
+
+.poster {
+    scale: 1;
+    transition: 0.3s ease-in-out;
+}
+
+.poster:hover {
+    scale: 1.02;
+
+}
+
+.box-card:hover {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+
+
+}
+
+.box-card {
+    width: 100%;
+    transition: 0.3s;
+    border-radius: 10px;
+    overflow: hidden;
+}
